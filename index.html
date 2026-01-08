@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>product preview card</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body
+    class="bg-[var(--Cream)] h-[900px] md:h-screen flex flex-row justify-center items-center"
+  >
+    <div
+      class="card-container w-[300px] md:w-[600px] md:h-[450px] m-auto md:flex md:flex-row"
+    >
+      <div
+        class="bg-[url(./images/image-product-mobile.jpg)] md:bg-[url(./images/image-product-desktop.jpg)] bg-center bg-cover w-full h-[400px] md:h-full"
+      ></div>
+
+      <!-- text section -->
+      <div
+        class="bg-white w-full h-[400px] p-[6%] md:px-[5%] md:py-[6%] md:h-full"
+      >
+        <h4 class="tracking-[0.5em] opacity-[0.5] mb-4 font-[Montserrat]">
+          PERFUME
+        </h4>
+        <h1 class="text-3xl leading-[1] font-[Fraunces] font-bold mb-4">
+          Gabrielle Essence Eau De Parfum
+        </h1>
+        <h3 class="text-sm opacity-[0.5] mb-4 font-[Montserrat]">
+          A floral, solar and voluptuous interpretation composed by Olivier
+          Polge, Perfumer-Creator for the House of CHANEL.
+        </h3>
+        <div class="flex items-center gap-6 font-[Fraunces] mb-4">
+          <h2 class="text-3xl text-[var(--Green-500)] font">$149.99</h2>
+          <h3 class="opacity-[0.5]"><s>$169.99</s></h3>
+        </div>
+        <div
+          class="text-white flex justify-center bg-[var(--Green-500)] gap-3 w-full p-4 rounded-md"
+        >
+          <img class="w-6" src="./images/icon-cart.svg" alt="" />
+          <h2 class="font-bold text-xl ">Add to Cart</h2>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
